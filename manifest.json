@@ -1,5 +1,47 @@
 {
   "schema_version": 1,
   "app_min_version": "0.1.0",
+  "model_packs": [
+    {
+      "id": "tiny-ava-v2-fa-female",
+      "version": "2.0.0",
+      "runtime": "onnxruntime-android",
+      "language": "fa-IR",
+      "sample_rate_hz": 24000,
+      "voices": [
+        { "id": "parisa", "speaker_id": 0, "label_fa": "پریسا", "gender": "female" },
+        { "id": "mana", "speaker_id": 2, "label_fa": "مانا", "gender": "female" }
+      ],
+      "license": {
+        "weights": "CC-BY-4.0",
+        "g2p": "MIT",
+        "attribution": "Powered by tiny-ava (Mehdi Allahyari / OncillaAI) — https://huggingface.co/mehdi-hf/tiny-ava"
+      },
+      "assets": [
+        {
+          "file": "tiny-ava-v2.onnx",
+          "role": "tts_model",
+          "size_bytes": 36034045,
+          "sha256": "ee49d4f51882cd7acbcd28ce7ace570e47897018d03db410b6b883bcc818bed2",
+          "url": "https://huggingface.co/mehdi-hf/tiny-ava/resolve/main/onnx/tiny-ava-v2.onnx"
+        },
+        {
+          "file": "g2p_encoder.onnx",
+          "role": "persian_g2p_encoder",
+          "size_bytes": 3459754,
+          "sha256": "ec31238d72af9ff64ad26779ea76557528a6603c535cfdb72308f8256fbf48c2",
+          "url": "https://raw.githubusercontent.com/mallahyari/tiny-ava/main/android-app/app/src/main/assets/models/g2p_encoder.onnx"
+        },
+        {
+          "file": "g2p_decoder.onnx",
+          "role": "persian_g2p_decoder",
+          "size_bytes": 5305604,
+          "sha256": "c5ee6f6070edf5a653257f2bd321910321a0b3600a7b52b93348512e57683351",
+          "url": "https://raw.githubusercontent.com/mallahyari/tiny-ava/main/android-app/app/src/main/assets/models/g2p_decoder.onnx"
+        }
+      ],
+      "status": "integrated_in_app_source_pending_device_validation"
+    }
+  ],
   "models": []
 }
