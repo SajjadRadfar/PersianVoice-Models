@@ -9,8 +9,18 @@
       "language": "fa-IR",
       "sample_rate_hz": 24000,
       "voices": [
-        { "id": "parisa", "speaker_id": 0, "label_fa": "پریسا", "gender": "female" },
-        { "id": "mana", "speaker_id": 2, "label_fa": "مانا", "gender": "female" }
+        {
+          "id": "parisa",
+          "speaker_id": 0,
+          "label_fa": "پریسا",
+          "gender": "female"
+        },
+        {
+          "id": "mana",
+          "speaker_id": 2,
+          "label_fa": "مانا",
+          "gender": "female"
+        }
       ],
       "license": {
         "weights": "CC-BY-4.0",
@@ -43,5 +53,29 @@
       "status": "integrated_in_app_source_pending_device_validation"
     }
   ],
-  "models": []
+  "models": [],
+  "candidate_models": [
+    {
+      "id": "alifthi-persian-vits",
+      "version": "120k-steps",
+      "source": "https://huggingface.co/alifthi/persian-TTS",
+      "architecture": "VITS-Piper-ONNX",
+      "language": "fa-IR",
+      "sample_rate_hz": 22050,
+      "speaker_count": 7,
+      "license": {
+        "weights": "CC-BY-4.0",
+        "attribution_required": true,
+        "frontend": "espeak-ng GPL-3.0; commercial distribution review required"
+      },
+      "assets": [],
+      "status": "evaluation_only_not_downloadable",
+      "blockers": [
+        "verify speaker gender and IDs from speakers.json and official samples",
+        "resolve GPL-3.0 espeak-ng frontend distribution strategy",
+        "verify ONNX file size and SHA-256 from downloaded bytes",
+        "validate Android ONNX inference and Persian pronunciation on Galaxy A36"
+      ]
+    }
+  ]
 }
