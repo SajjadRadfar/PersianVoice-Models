@@ -68,14 +68,92 @@
         "attribution_required": true,
         "frontend": "espeak-ng GPL-3.0; commercial distribution review required"
       },
-      "assets": [],
+      "assets": [
+        {
+          "file": "onnx/model.onnx",
+          "role": "piper_compatible_vits_model",
+          "display_size": "75.7 MB",
+          "url": "https://huggingface.co/alifthi/persian-TTS/resolve/main/onnx/model.onnx",
+          "size_bytes": null,
+          "sha256": null
+        },
+        {
+          "file": "onnx/model.onnx.json",
+          "role": "piper_model_metadata",
+          "display_size": "3.98 kB",
+          "url": "https://huggingface.co/alifthi/persian-TTS/resolve/main/onnx/model.onnx.json",
+          "size_bytes": null,
+          "sha256": null
+        },
+        {
+          "file": "speakers.json",
+          "role": "speaker_names",
+          "display_size": "86 Bytes",
+          "url": "https://huggingface.co/alifthi/persian-TTS/resolve/main/speakers.json",
+          "size_bytes": null,
+          "sha256": null
+        }
+      ],
       "status": "evaluation_only_not_downloadable",
       "blockers": [
-        "verify speaker gender and IDs from speakers.json and official samples",
-        "resolve GPL-3.0 espeak-ng frontend distribution strategy",
-        "verify ONNX file size and SHA-256 from downloaded bytes",
-        "validate Android ONNX inference and Persian pronunciation on Galaxy A36"
-      ]
+        "verify speaker gender and audio samples before public voice labels",
+        "resolve GPL-3.0 espeak-ng phonemizer licensing and distribution",
+        "download exact artifacts and calculate byte sizes and SHA-256 independently",
+        "validate Kotlin/Sherpa Android inference on Galaxy A36",
+        "test Persian numerals, half-space, punctuation, names and long text"
+      ],
+      "speakers": [
+        {
+          "id": 0,
+          "key": "fleurs",
+          "label_fa": "FLEURS",
+          "gender": "unknown",
+          "availability": "evaluation_only"
+        },
+        {
+          "id": 1,
+          "key": "gptinformal",
+          "label_fa": "GPTInformal",
+          "gender": "unknown",
+          "availability": "evaluation_only"
+        },
+        {
+          "id": 2,
+          "key": "mana",
+          "label_fa": "مانا",
+          "gender": "female_candidate",
+          "availability": "requires_audio_validation"
+        },
+        {
+          "id": 3,
+          "key": "psd_M04",
+          "label_fa": "گوینده PSD M04",
+          "gender": "male_candidate",
+          "availability": "requires_audio_validation"
+        },
+        {
+          "id": 4,
+          "key": "psd_M12",
+          "label_fa": "گوینده PSD M12",
+          "gender": "male_candidate",
+          "availability": "requires_audio_validation"
+        },
+        {
+          "id": 5,
+          "key": "psd_M27",
+          "label_fa": "گوینده PSD M27",
+          "gender": "male_candidate",
+          "availability": "requires_audio_validation"
+        },
+        {
+          "id": 6,
+          "key": "psd_M40",
+          "label_fa": "گوینده PSD M40",
+          "gender": "male_candidate",
+          "availability": "requires_audio_validation"
+        }
+      ],
+      "runtime": "sherpa-onnx-android (Piper/VITS compatible; integration pending)"
     }
   ]
 }
