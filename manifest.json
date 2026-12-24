@@ -29,7 +29,7 @@
           "file": "g2p_encoder.onnx",
           "role": "persian_g2p_encoder",
           "size_bytes": 3459754,
-          "sha256": "ec31238d72af9ff64ad26779ea76557528a6603c535cfdb72308f8256fbf48c2",
+          "sha256": "aa22db88525e657f1c1d44ba55ebb1e7e08d8693dcc6a5a22a5c053b518a600f",
           "url": "https://raw.githubusercontent.com/mallahyari/tiny-ava/main/android-app/app/src/main/assets/models/g2p_encoder.onnx"
         },
         {
